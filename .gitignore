@@ -1,9 +1,11 @@
-.idea/
-.venv/
 .env
+.env.*
+!.env.example
+
+.venv/
 venv/
 __pycache__/
 *.pyc
-*.py[cod]
-.ruff_cache/
-logs/
+
+*.pem
+*.key

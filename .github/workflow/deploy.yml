@@ -8,9 +8,6 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      packages: write
     outputs:
       image: ${{ steps.meta.outputs.tags }}
       repo: ${{ steps.repo.outputs.repo }}
@@ -58,7 +55,7 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
-    permissions: {}
+
     steps:
       - name: Send deploy request
         run: |
